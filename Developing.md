@@ -12,7 +12,7 @@ Please look up documentation on using C# and .NET, as well as Visual Studio on y
 
 ### Project Breakdown
 
-* ZDC.Client - The client project, utilize Blazor WASM.
+* ZDC.Client - The client project, utilizes Blazor WASM.
 * ZDC.Server - The backend project, utilizes ASP.NET.
 * ZDC.Shared - A shared library containing database models, dtos, exceptions, and more.
 * ZDC.Jobs - A console project to run many of the jobs such as roster update, weather update, controller logs, and more.
