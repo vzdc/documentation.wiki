@@ -1,6 +1,6 @@
 ## Working with .NET
 ***
-The vZDC technology stack heavily uses the C# language using the .NET platform.
+The vZDC technology stack uses the C# and .NET platform
 
 Download the latest version of .NET [here](https://dotnet.microsoft.com/en-us/download)
 
