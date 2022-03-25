@@ -6,6 +6,8 @@ Download the latest version of .NET [here](https://dotnet.microsoft.com/en-us/do
 
 The recommended IDE is Visual Studio 2022 which can be found [here](https://visualstudio.microsoft.com/)
 
+You can also use VSCode and the .NET CLI, but research that on your own time.
+
 Please look up documentation on using C# and .NET, as well as Visual Studio on your own time.
 
 ### Project Breakdown
