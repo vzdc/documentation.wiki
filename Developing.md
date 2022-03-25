@@ -1,8 +1,11 @@
 ## Working with .NET
 ***
 The vZDC technology stack heavily uses the C# language using the .NET platform.
+
 Download the latest version of .NET [here](https://dotnet.microsoft.com/en-us/download)
+
 The recommended IDE is Visual Studio 2022 which can be found [here](https://visualstudio.microsoft.com/)
+
 Please look up documentation on using C# and .NET, as well as Visual Studio on your own time.
 
 ### Project Breakdown
